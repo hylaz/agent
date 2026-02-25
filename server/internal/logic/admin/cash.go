@@ -7,6 +7,7 @@ package admin
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
@@ -14,16 +15,16 @@ import (
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/library/location"
-	"hotgo/internal/model"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/library/hgorm/hook"
+	"github.com/hylaz/agent/internal/library/location"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/adminin"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
 )
 
 type sAdminCash struct{}

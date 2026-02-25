@@ -7,12 +7,13 @@ package sys
 
 import (
 	"context"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
 
 	"github.com/gogf/gf/v2/errors/gerror"
 )

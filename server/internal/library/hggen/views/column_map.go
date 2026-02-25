@@ -7,8 +7,8 @@ package views
 
 import (
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/utility/validate"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 // 字段映射关系

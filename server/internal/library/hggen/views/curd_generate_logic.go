@@ -9,10 +9,11 @@ import (
 	"bytes"
 	"context"
 	"fmt"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/consts"
-	"hotgo/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 )
 
 const (

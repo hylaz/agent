@@ -7,12 +7,13 @@ package base
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/api/home/base"
-	"hotgo/internal/consts"
-	"hotgo/internal/model"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/api/home/base"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 // Site 基础

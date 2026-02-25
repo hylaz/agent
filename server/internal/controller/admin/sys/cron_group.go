@@ -7,8 +7,9 @@ package sys
 
 import (
 	"context"
-	"hotgo/api/admin/cron"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/cron"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

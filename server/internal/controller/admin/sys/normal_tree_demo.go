@@ -8,9 +8,10 @@ package sys
 
 import (
 	"context"
-	"hotgo/api/admin/normaltreedemo"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/normaltreedemo"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

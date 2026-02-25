@@ -7,8 +7,9 @@ package hook
 
 import (
 	"context"
-	"hotgo/internal/dao"
-	"hotgo/utility/convert"
+
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/utility/convert"
 
 	"github.com/gogf/gf/v2/container/gvar"
 	"github.com/gogf/gf/v2/database/gdb"

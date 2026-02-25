@@ -7,11 +7,12 @@ package file
 
 import (
 	"bytes"
-	"hotgo/utility/format"
 	"io"
 	"mime/multipart"
 	"os"
 	"path/filepath"
+
+	"github.com/hylaz/agent/utility/format"
 
 	"github.com/gogf/gf/v2/os/gfile"
 )

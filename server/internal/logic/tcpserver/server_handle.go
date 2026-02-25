@@ -8,16 +8,17 @@ package tcpserver
 import (
 	"context"
 	"fmt"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/network/tcp"
-	"hotgo/internal/model/entity"
-	"hotgo/utility/convert"
-	"hotgo/utility/encrypt"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/network/tcp"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/utility/convert"
+	"github.com/hylaz/agent/utility/encrypt"
 )
 
 // onServerLogin 处理客户端登录

@@ -7,14 +7,15 @@ package sys
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/library/dict"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/addons"
+	"github.com/hylaz/agent/internal/library/dict"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
 )
 
 type sSysAddons struct{}

@@ -7,7 +7,8 @@ package dict
 
 import (
 	"hash/fnv"
-	"hotgo/internal/model"
+
+	"github.com/hylaz/agent/internal/model"
 
 	"github.com/gogf/gf/v2/util/gconv"
 )

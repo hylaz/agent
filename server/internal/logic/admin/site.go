@@ -7,16 +7,17 @@ package admin
 
 import (
 	"context"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/token"
-	"hotgo/internal/model"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/library/token"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/adminin"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/simple"
 
 	"github.com/gogf/gf/v2/crypto/gmd5"
 	"github.com/gogf/gf/v2/database/gdb"

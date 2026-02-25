@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"hotgo/internal/dao/internal"
+	"github.com/hylaz/agent/internal/dao/internal"
 )
 
 // sysAddonsConfigDao is the data access object for the table hg_sys_addons_config.

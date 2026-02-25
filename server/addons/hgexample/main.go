@@ -7,16 +7,17 @@ package hgexample
 
 import (
 	"context"
+	"sync"
+
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gctx"
-	_ "hotgo/addons/hgexample/crons"
-	"hotgo/addons/hgexample/global"
-	_ "hotgo/addons/hgexample/logic"
-	_ "hotgo/addons/hgexample/queues"
-	"hotgo/addons/hgexample/router"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/service"
-	"sync"
+	_ "github.com/hylaz/agent/addons/hgexample/crons"
+	"github.com/hylaz/agent/addons/hgexample/global"
+	_ "github.com/hylaz/agent/addons/hgexample/logic"
+	_ "github.com/hylaz/agent/addons/hgexample/queues"
+	"github.com/hylaz/agent/addons/hgexample/router"
+	"github.com/hylaz/agent/internal/library/addons"
+	"github.com/hylaz/agent/internal/service"
 )
 
 type module struct {

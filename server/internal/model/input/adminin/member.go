@@ -8,14 +8,15 @@ package adminin
 import (
 	"context"
 	"fmt"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
-	"hotgo/utility/validate"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 // MemberUpdateCashInp 更新会员提现信息

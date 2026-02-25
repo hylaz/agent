@@ -8,7 +8,7 @@ package convert
 import (
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/utility/validate"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 // IpFilterStrategy ip过滤策略

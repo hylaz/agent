@@ -3,11 +3,11 @@ package pay
 import (
 	"context"
 
-	v1 "hotgo/api/api/pay/v1"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/response"
-	"hotgo/internal/model/input/payin"
-	"hotgo/internal/service"
+	v1 "github.com/hylaz/agent/api/api/pay/v1"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/response"
+	"github.com/hylaz/agent/internal/model/input/payin"
+	"github.com/hylaz/agent/internal/service"
 
 	"github.com/gogf/gf/v2/frame/g"
 )

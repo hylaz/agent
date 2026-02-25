@@ -1,9 +1,10 @@
 package db
 
 import (
-	"hotgo/internal/consts"
 	"strings"
 	"unicode"
+
+	"github.com/hylaz/agent/internal/consts"
 
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/text/gstr"

@@ -8,10 +8,11 @@ package sysin
 
 import (
 	"context"
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
-	"hotgo/utility/tree"
+
+	"github.com/hylaz/agent/internal/library/hgorm/hook"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/utility/tree"
 
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"

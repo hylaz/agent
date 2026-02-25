@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"hotgo/internal/dao/internal"
+	"github.com/hylaz/agent/internal/dao/internal"
 )
 
 // adminPostDao is the data access object for the table hg_admin_post.

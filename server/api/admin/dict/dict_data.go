@@ -7,8 +7,8 @@ package dict
 
 import (
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 )
 
 // DataEditReq 修改/新增字典数据

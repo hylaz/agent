@@ -7,12 +7,13 @@ package router
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/addons/hgexample/controller/api"
-	"hotgo/addons/hgexample/global"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/addons/hgexample/controller/api"
+	"github.com/hylaz/agent/addons/hgexample/global"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/addons"
+	"github.com/hylaz/agent/internal/service"
 )
 
 // Api 前台路由

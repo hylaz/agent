@@ -7,11 +7,12 @@ package fix
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hgorm"
-	"hotgo/internal/model/entity"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/hgorm"
+	"github.com/hylaz/agent/internal/model/entity"
 )
 
 // UpdateAdminMenuTree 更新菜单关系树

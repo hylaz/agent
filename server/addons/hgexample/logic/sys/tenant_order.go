@@ -9,14 +9,15 @@ package sys
 import (
 	"context"
 	"fmt"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/addons/hgexample/service"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/model/input/form"
-	"hotgo/utility/convert"
-	"hotgo/utility/excel"
+
+	"github.com/hylaz/agent/addons/hgexample/model/input/sysin"
+	"github.com/hylaz/agent/addons/hgexample/service"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/hgorm/handler"
+	"github.com/hylaz/agent/internal/library/hgorm/hook"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/utility/convert"
+	"github.com/hylaz/agent/utility/excel"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/errors/gerror"

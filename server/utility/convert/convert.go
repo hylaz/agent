@@ -6,13 +6,14 @@
 package convert
 
 import (
-	"github.com/gogf/gf/v2/database/gdb"
-	"github.com/gogf/gf/v2/errors/gerror"
-	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/utility/validate"
 	"reflect"
 	"unicode"
 	"unsafe"
+
+	"github.com/gogf/gf/v2/database/gdb"
+	"github.com/gogf/gf/v2/errors/gerror"
+	"github.com/gogf/gf/v2/text/gstr"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 var (

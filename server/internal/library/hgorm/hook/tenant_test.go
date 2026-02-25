@@ -9,14 +9,15 @@ import (
 	_ "github.com/gogf/gf/contrib/drivers/mysql/v2"
 
 	"context"
+	"testing"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gctx"
 	"github.com/gogf/gf/v2/util/grand"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/model"
-	"testing"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/hgorm/hook"
+	"github.com/hylaz/agent/internal/model"
 )
 
 func init() {

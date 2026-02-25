@@ -7,7 +7,7 @@ package common
 
 import (
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/internal/websocket"
+	"github.com/hylaz/agent/internal/websocket"
 )
 
 var (

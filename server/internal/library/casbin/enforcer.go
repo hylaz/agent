@@ -8,10 +8,11 @@ package casbin
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
 	"net/http"
 	"strings"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
 
 	"github.com/casbin/casbin/v2"
 	"github.com/casbin/casbin/v2/model"

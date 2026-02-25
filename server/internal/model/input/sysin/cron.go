@@ -6,9 +6,9 @@
 package sysin
 
 import (
-	"hotgo/internal/library/cron"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
+	"github.com/hylaz/agent/internal/library/cron"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/form"
 )
 
 // CronMaxSortInp 最大排序

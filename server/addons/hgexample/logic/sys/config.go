@@ -7,12 +7,13 @@ package sys
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/addons/hgexample/global"
-	"hotgo/addons/hgexample/model"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/addons/hgexample/service"
-	isc "hotgo/internal/service"
+	"github.com/hylaz/agent/addons/hgexample/global"
+	"github.com/hylaz/agent/addons/hgexample/model"
+	"github.com/hylaz/agent/addons/hgexample/model/input/sysin"
+	"github.com/hylaz/agent/addons/hgexample/service"
+	isc "github.com/hylaz/agent/internal/service"
 )
 
 type sSysConfig struct{}

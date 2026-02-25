@@ -7,9 +7,10 @@ package service
 
 import (
 	"context"
-	"hotgo/addons/hgexample/model"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/internal/library/hgorm/handler"
+
+	"github.com/hylaz/agent/addons/hgexample/model"
+	"github.com/hylaz/agent/addons/hgexample/model/input/sysin"
+	"github.com/hylaz/agent/internal/library/hgorm/handler"
 
 	"github.com/gogf/gf/v2/database/gdb"
 )

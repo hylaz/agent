@@ -7,8 +7,9 @@ package sys
 
 import (
 	"context"
+
+	"github.com/hylaz/agent/addons/hgexample/api/admin/comp"
 	"github.com/xuri/excelize/v2"
-	"hotgo/addons/hgexample/api/admin/comp"
 )
 
 var (

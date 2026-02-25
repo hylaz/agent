@@ -8,17 +8,18 @@ package views
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/hggen/views/gohtml"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/utility/convert"
-	"hotgo/utility/simple"
-	"hotgo/utility/validate"
 	"os"
 	"regexp"
 	"strings"
 	"unicode"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/hggen/views/gohtml"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/utility/convert"
+	"github.com/hylaz/agent/utility/simple"
+	"github.com/hylaz/agent/utility/validate"
 
 	"github.com/gogf/gf/v2/util/gutil"
 

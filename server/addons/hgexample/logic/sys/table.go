@@ -8,21 +8,22 @@ package sys
 import (
 	"context"
 	"fmt"
+
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gctx"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/addons/hgexample/service"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/hgorm"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/model/input/form"
-	"hotgo/utility/convert"
-	"hotgo/utility/excel"
-	"hotgo/utility/validate"
+	"github.com/hylaz/agent/addons/hgexample/model/input/sysin"
+	"github.com/hylaz/agent/addons/hgexample/service"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/library/hgorm"
+	"github.com/hylaz/agent/internal/library/hgorm/handler"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/utility/convert"
+	"github.com/hylaz/agent/utility/excel"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 type sSysTable struct{}

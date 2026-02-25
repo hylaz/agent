@@ -7,13 +7,14 @@ package tcpclient
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gctx"
-	"hotgo/api/servmsg"
-	"hotgo/internal/library/network/tcp"
-	"hotgo/internal/model/input/servmsgin"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/api/servmsg"
+	"github.com/hylaz/agent/internal/library/network/tcp"
+	"github.com/hylaz/agent/internal/model/input/servmsgin"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 // tcp客户端

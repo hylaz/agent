@@ -9,12 +9,13 @@ import (
 	_ "github.com/gogf/gf/contrib/nosql/redis/v2"
 
 	"context"
-	"github.com/gogf/gf/v2/errors/gerror"
-	"hotgo/internal/library/hgrds/lock"
 	"runtime"
 	"sync"
 	"testing"
 	"time"
+
+	"github.com/gogf/gf/v2/errors/gerror"
+	"github.com/hylaz/agent/internal/library/hgrds/lock"
 )
 
 func TestDefaultLock(t *testing.T) {

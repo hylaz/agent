@@ -7,11 +7,12 @@ package queue
 
 import (
 	"context"
-	"hotgo/internal/consts"
-	"hotgo/utility/simple"
-	"hotgo/utility/validate"
 	"sync"
 	"time"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/utility/simple"
+	"github.com/hylaz/agent/utility/validate"
 
 	"github.com/apache/rocketmq-client-go/v2"
 	"github.com/apache/rocketmq-client-go/v2/admin"
@@ -252,7 +253,7 @@ func RegisterRocketMqProducer() (mqIns *RocketMq, err error) {
 		return nil, err
 	}
 
-	_, err = mqIns.producerIns.SendSync(ctx, primitive.NewMessage("hotgo-ping", []byte("1")))
+	_, err = mqIns.producerIns.SendSync(ctx, primitive.NewMessage("github.com/hylaz/agent-ping", []byte("1")))
 	if err != nil {
 		err = gerror.Newf("连通性测试不通过，请检查`queue.rocketmq.nameSrvAdders`或权限配置是否有误。err:%+v", err.Error())
 		return nil, err

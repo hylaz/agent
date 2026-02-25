@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"hotgo/internal/dao/internal"
+	"github.com/hylaz/agent/internal/dao/internal"
 )
 
 // sysServeLicenseDao is the data access object for the table hg_sys_serve_license.

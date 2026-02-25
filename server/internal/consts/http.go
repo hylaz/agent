@@ -7,9 +7,10 @@ package consts
 
 import (
 	"fmt"
-	"hotgo/internal/library/dict"
-	"hotgo/internal/model"
 	"net/http"
+
+	"github.com/hylaz/agent/internal/library/dict"
+	"github.com/hylaz/agent/internal/model"
 
 	"github.com/gogf/gf/v2/errors/gcode"
 )

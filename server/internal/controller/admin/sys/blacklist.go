@@ -7,8 +7,9 @@ package sys
 
 import (
 	"context"
-	"hotgo/api/admin/blacklist"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/blacklist"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

@@ -7,12 +7,13 @@ package common
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/api/admin/common"
-	"hotgo/internal/library/storager"
-	"hotgo/internal/service"
-	"hotgo/utility/validate"
+	"github.com/hylaz/agent/api/admin/common"
+	"github.com/hylaz/agent/internal/library/storager"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 var Upload = new(cUpload)

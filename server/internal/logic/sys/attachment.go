@@ -7,17 +7,18 @@ package sys
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/errors/gerror"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/dict"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/library/storager"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/format"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/library/dict"
+	"github.com/hylaz/agent/internal/library/hgorm/handler"
+	"github.com/hylaz/agent/internal/library/storager"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/format"
 )
 
 type sSysAttachment struct{}

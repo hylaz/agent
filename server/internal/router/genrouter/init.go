@@ -7,10 +7,11 @@ package genrouter
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/consts"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 var (

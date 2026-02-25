@@ -10,11 +10,12 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/dict"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/utility/convert"
 	"strings"
+
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/dict"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/utility/convert"
 
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"

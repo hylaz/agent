@@ -8,10 +8,11 @@ package queues
 import (
 	"context"
 	"encoding/json"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/queue"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/queue"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/service"
 )
 
 func init() {

@@ -8,8 +8,8 @@ package handler
 import (
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/library/contexts"
-	"hotgo/utility/convert"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/utility/convert"
 )
 
 // FilterTenant 过滤多租户数据权限

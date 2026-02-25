@@ -8,14 +8,15 @@ package addons
 import (
 	"context"
 	"fmt"
+	"strconv"
+	"strings"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/os/gfile"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/consts"
-	"hotgo/internal/model"
-	"hotgo/utility/validate"
-	"strconv"
-	"strings"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 type BuildOption struct {

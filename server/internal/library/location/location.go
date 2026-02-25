@@ -8,12 +8,13 @@ package location
 import (
 	"context"
 	"fmt"
-	"hotgo/utility/validate"
 	"io"
 	"net"
 	"net/http"
 	"strings"
 	"time"
+
+	"github.com/hylaz/agent/utility/validate"
 
 	"github.com/gogf/gf/v2/encoding/gcharset"
 	"github.com/gogf/gf/v2/errors/gerror"

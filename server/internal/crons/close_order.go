@@ -7,12 +7,13 @@ package crons
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/cron"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/cron"
+	"github.com/hylaz/agent/internal/service"
 )
 
 func init() {

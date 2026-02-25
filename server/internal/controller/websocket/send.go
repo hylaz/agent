@@ -7,9 +7,10 @@ package websocket
 
 import (
 	"context"
-	"hotgo/api/websocket/base"
-	"hotgo/internal/websocket"
-	"hotgo/utility/simple"
+
+	"github.com/hylaz/agent/api/websocket/base"
+	"github.com/hylaz/agent/internal/websocket"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 // Send 通过http发送ws消息

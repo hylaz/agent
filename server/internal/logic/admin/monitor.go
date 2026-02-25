@@ -7,18 +7,19 @@ package admin
 
 import (
 	"context"
+	"runtime"
+	"sync"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gcron"
 	"github.com/gogf/gf/v2/os/gtime"
+	"github.com/hylaz/agent/internal/library/location"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/format"
+	"github.com/hylaz/agent/utility/simple"
 	"github.com/shirou/gopsutil/v3/load"
 	"github.com/shirou/gopsutil/v3/net"
-	"hotgo/internal/library/location"
-	"hotgo/internal/model"
-	"hotgo/internal/service"
-	"hotgo/utility/format"
-	"hotgo/utility/simple"
-	"runtime"
-	"sync"
 )
 
 type sAdminMonitor struct {

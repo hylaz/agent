@@ -7,16 +7,17 @@ package cmd
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gcmd"
 	"github.com/gogf/gf/v2/util/gmode"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/library/casbin"
-	"hotgo/internal/library/hggen"
-	"hotgo/internal/router"
-	"hotgo/internal/service"
-	"hotgo/internal/websocket"
+	"github.com/hylaz/agent/internal/library/addons"
+	"github.com/hylaz/agent/internal/library/casbin"
+	"github.com/hylaz/agent/internal/library/hggen"
+	"github.com/hylaz/agent/internal/router"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/internal/websocket"
 )
 
 var (

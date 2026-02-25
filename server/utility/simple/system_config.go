@@ -7,12 +7,13 @@ package simple
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
 )
 
 // AppName 应用名称
 func AppName(ctx context.Context) string {
-	return g.Cfg().MustGet(ctx, "system.appName", "hotgo").String()
+	return g.Cfg().MustGet(ctx, "system.appName", "github.com/hylaz/agent").String()
 }
 
 // Debug debug

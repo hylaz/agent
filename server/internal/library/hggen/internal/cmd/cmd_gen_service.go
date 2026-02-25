@@ -7,7 +7,7 @@
 package cmd
 
 import (
-	"hotgo/internal/library/hggen/internal/cmd/genservice"
+	"github.com/hylaz/agent/internal/library/hggen/internal/cmd/genservice"
 )
 
 type (

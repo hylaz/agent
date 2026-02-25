@@ -6,31 +6,33 @@
 package hggen
 
 import (
-	_ "hotgo/internal/library/hggen/internal/cmd/gendao"
-	"hotgo/internal/library/hggen/internal/utility/utils"
 	_ "unsafe"
+
+	_ "github.com/hylaz/agent/internal/library/hggen/internal/cmd/gendao"
+	"github.com/hylaz/agent/internal/library/hggen/internal/utility/utils"
 
 	"github.com/gogf/gf/v2/os/gfile"
 
 	"context"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/library/hggen/internal/cmd"
-	"hotgo/internal/library/hggen/internal/cmd/gendao"
-	"hotgo/internal/library/hggen/internal/cmd/genservice"
-	"hotgo/internal/library/hggen/views"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
 	"sort"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/addons"
+	"github.com/hylaz/agent/internal/library/hggen/internal/cmd"
+	"github.com/hylaz/agent/internal/library/hggen/internal/cmd/gendao"
+	"github.com/hylaz/agent/internal/library/hggen/internal/cmd/genservice"
+	"github.com/hylaz/agent/internal/library/hggen/views"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
 
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/util/gconv"
 )
 
-//go:linkname doGenDaoForArray hotgo/internal/library/hggen/internal/cmd/gendao.doGenDaoForArray
+//go:linkname doGenDaoForArray github.com/hylaz/agent/internal/library/hggen/internal/cmd/gendao.doGenDaoForArray
 func doGenDaoForArray(ctx context.Context, index int, in gendao.CGenDaoInput)
 
 // Dao 生成数据库实体

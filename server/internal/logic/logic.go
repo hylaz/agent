@@ -5,13 +5,13 @@
 package logic
 
 import (
-	_ "hotgo/internal/logic/admin"
-	_ "hotgo/internal/logic/common"
-	_ "hotgo/internal/logic/hook"
-	_ "hotgo/internal/logic/middleware"
-	_ "hotgo/internal/logic/pay"
-	_ "hotgo/internal/logic/sys"
-	_ "hotgo/internal/logic/tcpclient"
-	_ "hotgo/internal/logic/tcpserver"
-	_ "hotgo/internal/logic/view"
+	_ "github.com/hylaz/agent/internal/logic/admin"
+	_ "github.com/hylaz/agent/internal/logic/common"
+	_ "github.com/hylaz/agent/internal/logic/hook"
+	_ "github.com/hylaz/agent/internal/logic/middleware"
+	_ "github.com/hylaz/agent/internal/logic/pay"
+	_ "github.com/hylaz/agent/internal/logic/sys"
+	_ "github.com/hylaz/agent/internal/logic/tcpclient"
+	_ "github.com/hylaz/agent/internal/logic/tcpserver"
+	_ "github.com/hylaz/agent/internal/logic/view"
 )

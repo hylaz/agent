@@ -7,8 +7,8 @@ package table
 
 import (
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/internal/model/input/form"
+	"github.com/hylaz/agent/addons/hgexample/model/input/sysin"
+	"github.com/hylaz/agent/internal/model/input/form"
 )
 
 // ListReq 查询列表

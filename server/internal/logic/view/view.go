@@ -7,18 +7,19 @@ package view
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gfile"
 	"github.com/gogf/gf/v2/os/gres"
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/model"
-	"hotgo/internal/service"
-	"hotgo/utility/charset"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/internal/library/addons"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/charset"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 type sView struct{}

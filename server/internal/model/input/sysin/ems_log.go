@@ -7,8 +7,8 @@ package sysin
 
 import (
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/form"
 )
 
 // EmsLogEditInp 修改/新增数据

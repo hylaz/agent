@@ -7,11 +7,12 @@ package cmd
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/os/gcmd"
-	"hotgo/internal/global"
-	"hotgo/internal/library/queue"
-	_ "hotgo/internal/queues"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/internal/global"
+	"github.com/hylaz/agent/internal/library/queue"
+	_ "github.com/hylaz/agent/internal/queues"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 var (

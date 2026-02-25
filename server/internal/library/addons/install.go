@@ -7,8 +7,9 @@ package addons
 
 import (
 	"context"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/errors/gerror"

@@ -8,8 +8,8 @@ package sysin
 import (
 	"github.com/gogf/gf/v2/encoding/gjson"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/form"
 )
 
 // TreeTableListInp 获取列表

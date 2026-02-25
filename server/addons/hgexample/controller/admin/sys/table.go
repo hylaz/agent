@@ -7,8 +7,9 @@ package sys
 
 import (
 	"context"
-	"hotgo/addons/hgexample/api/admin/table"
-	"hotgo/addons/hgexample/service"
+
+	"github.com/hylaz/agent/addons/hgexample/api/admin/table"
+	"github.com/hylaz/agent/addons/hgexample/service"
 )
 
 var (

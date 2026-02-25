@@ -8,10 +8,10 @@ package handler
 import (
 	"regexp"
 
-	"hotgo/internal/consts"
-	"hotgo/internal/model/input/form"
-	"hotgo/utility/convert"
-	"hotgo/utility/db"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/utility/convert"
+	"github.com/hylaz/agent/utility/db"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/frame/g"

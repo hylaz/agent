@@ -5,7 +5,7 @@
 // @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
 package global
 
-import "hotgo/internal/library/addons"
+import "github.com/hylaz/agent/internal/library/addons"
 
 var (
 	skeleton *addons.Skeleton // 插件架子

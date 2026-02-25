@@ -8,11 +8,12 @@ package tcp_test
 import (
 	"context"
 	"fmt"
-	"github.com/gogf/gf/v2/os/gctx"
-	"github.com/gogf/gf/v2/test/gtest"
-	"hotgo/internal/library/network/tcp"
 	"testing"
 	"time"
+
+	"github.com/gogf/gf/v2/os/gctx"
+	"github.com/gogf/gf/v2/test/gtest"
+	"github.com/hylaz/agent/internal/library/network/tcp"
 )
 
 var T *testing.T // 声明一个全局的 *testing.T 变量
@@ -62,7 +63,7 @@ func onTestRPCMsg(ctx context.Context, req *TestRPCMsgReq) (res *TestRPCMsgRes, 
 
 func startTCPServer() {
 	serv := tcp.NewServer(&tcp.ServerConfig{
-		Name: "hotgo",
+		Name: "github.com/hylaz/agent",
 		Addr: ":8002",
 	})
 

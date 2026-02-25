@@ -7,14 +7,15 @@ package service
 
 import (
 	"context"
-	"hotgo/api/admin/role"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/model"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/payin"
-	"hotgo/utility/tree"
+
+	"github.com/hylaz/agent/api/admin/role"
+	"github.com/hylaz/agent/internal/library/hgorm/handler"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/adminin"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/input/payin"
+	"github.com/hylaz/agent/utility/tree"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/database/gredis"

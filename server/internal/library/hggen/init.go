@@ -7,12 +7,13 @@ package hggen
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gfile"
 	"github.com/gogf/gf/v2/util/gconv"
+	"github.com/hylaz/agent/internal/library/hggen/internal/cmd/gendao"
+	"github.com/hylaz/agent/internal/library/hggen/internal/cmd/genservice"
 	"gopkg.in/yaml.v3"
-	"hotgo/internal/library/hggen/internal/cmd/gendao"
-	"hotgo/internal/library/hggen/internal/cmd/genservice"
 )
 
 const (

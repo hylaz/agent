@@ -7,9 +7,10 @@ package sys
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
-	"hotgo/api/admin/log"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/api/admin/log"
+	"github.com/hylaz/agent/internal/service"
 )
 
 // Log 日志

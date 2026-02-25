@@ -7,11 +7,12 @@ package home
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/addons/hgexample/api/home/index"
-	"hotgo/addons/hgexample/service"
-	"hotgo/internal/model"
-	isc "hotgo/internal/service"
+	"github.com/hylaz/agent/addons/hgexample/api/home/index"
+	"github.com/hylaz/agent/addons/hgexample/service"
+	"github.com/hylaz/agent/internal/model"
+	isc "github.com/hylaz/agent/internal/service"
 )
 
 // Index 基础

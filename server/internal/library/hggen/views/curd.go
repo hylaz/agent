@@ -7,18 +7,19 @@ package views
 
 import (
 	"context"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hggen/internal/cmd/gendao"
-	"hotgo/internal/library/hgorm"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/convert"
-	"hotgo/utility/file"
-	"hotgo/utility/tree"
 	"runtime"
 	"strings"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/hggen/internal/cmd/gendao"
+	"github.com/hylaz/agent/internal/library/hgorm"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/convert"
+	"github.com/hylaz/agent/utility/file"
+	"github.com/hylaz/agent/utility/tree"
 
 	"github.com/gogf/gf/v2/container/gvar"
 	"github.com/gogf/gf/v2/database/gdb"
@@ -367,9 +368,9 @@ func (l *gCurd) loadView(ctx context.Context, in *CurdPreviewInput) (err error) 
 	importApi := gstr.Replace(temp.ApiPath, "./", modName+"/") + "/" + strings.ToLower(in.In.VarName)
 	importInput := gstr.Replace(temp.InputPath, "./", modName+"/")
 	importController := gstr.Replace(temp.ControllerPath, "./", modName+"/")
-	importService := "hotgo/internal/service"
+	importService := "github.com/hylaz/agent/internal/service"
 	if temp.IsAddon {
-		importService = "hotgo/addons/" + in.In.AddonName + "/service"
+		importService = "github.com/hylaz/agent/addons/" + in.In.AddonName + "/service"
 	}
 
 	in.options.ImportWebApi = "@/api/" + gstr.LcFirst(in.In.VarName)
@@ -896,7 +897,7 @@ func (l *gCurd) generateSqlContent(ctx context.Context, in *CurdPreviewInput) (e
 			"menuTable":     config.Prefix + "admin_menu",
 			"mainComponent": "LAYOUT",
 		}
-		genFile     = new(sysin.GenFile)
+		genFile      = new(sysin.GenFile)
 		templateName = "source.sql.template"
 	)
 

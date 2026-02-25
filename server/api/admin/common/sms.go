@@ -7,7 +7,7 @@ package common
 
 import (
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 )
 
 // SendTestSmsReq 发送测试短信

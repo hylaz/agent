@@ -7,10 +7,11 @@ package admin
 
 import (
 	"context"
-	"hotgo/api/admin/role"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/role"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

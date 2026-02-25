@@ -7,8 +7,9 @@ package admin
 
 import (
 	"context"
-	"hotgo/api/admin/dept"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/dept"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

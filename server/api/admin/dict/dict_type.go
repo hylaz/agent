@@ -7,7 +7,7 @@ package dict
 
 import (
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 )
 
 // TypeTreeReq 字典类型树

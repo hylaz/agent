@@ -7,7 +7,8 @@ package service
 
 import (
 	"context"
-	"hotgo/internal/model"
+
+	"github.com/hylaz/agent/internal/model"
 )
 
 type (

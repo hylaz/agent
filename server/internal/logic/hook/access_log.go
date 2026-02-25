@@ -7,14 +7,15 @@ package hook
 
 import (
 	"context"
+	"strings"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
-	"strings"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 // 忽略的请求方式

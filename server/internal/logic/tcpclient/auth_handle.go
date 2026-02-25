@@ -7,8 +7,9 @@ package tcpclient
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/api/servmsg"
+	"github.com/hylaz/agent/api/servmsg"
 )
 
 // OnResponseAuthSummary 响应授权信息

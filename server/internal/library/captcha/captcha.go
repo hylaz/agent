@@ -7,8 +7,9 @@ package captcha
 
 import (
 	"context"
-	"hotgo/internal/consts"
 	"image/color"
+
+	"github.com/hylaz/agent/internal/consts"
 
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/text/gstr"

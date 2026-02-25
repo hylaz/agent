@@ -15,9 +15,9 @@ import (
 	"github.com/gogf/gf/v2/os/gview"
 	"github.com/gogf/gf/v2/text/gstr"
 
-	"hotgo/internal/library/hggen/internal/consts"
-	"hotgo/internal/library/hggen/internal/utility/mlog"
-	"hotgo/internal/library/hggen/internal/utility/utils"
+	"github.com/hylaz/agent/internal/library/hggen/internal/consts"
+	"github.com/hylaz/agent/internal/library/hggen/internal/utility/mlog"
+	"github.com/hylaz/agent/internal/library/hggen/internal/utility/utils"
 )
 
 func generateEntity(ctx context.Context, in CGenDaoInternalInput) {

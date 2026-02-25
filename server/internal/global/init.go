@@ -8,6 +8,9 @@ package global
 import (
 	"context"
 	"fmt"
+	"runtime"
+	"strings"
+
 	"github.com/gogf/gf/contrib/trace/jaeger/v2"
 	"github.com/gogf/gf/v2"
 	"github.com/gogf/gf/v2/container/gvar"
@@ -19,16 +22,14 @@ import (
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gmode"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/cache"
-	"hotgo/internal/library/queue"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/service"
-	"hotgo/utility/charset"
-	"hotgo/utility/simple"
-	"hotgo/utility/validate"
-	"runtime"
-	"strings"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/cache"
+	"github.com/hylaz/agent/internal/library/queue"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/charset"
+	"github.com/hylaz/agent/utility/simple"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 func Init(ctx context.Context) {

@@ -7,7 +7,8 @@ package tcpclient
 
 import (
 	"context"
-	"hotgo/internal/library/network/tcp"
+
+	"github.com/hylaz/agent/internal/library/network/tcp"
 )
 
 // DefaultInterceptor 默认拦截器

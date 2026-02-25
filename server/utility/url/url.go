@@ -8,11 +8,12 @@ package url
 import (
 	"context"
 	"fmt"
+	"strings"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/utility/validate"
-	"strings"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 // UriToMap 将URL参数转为map

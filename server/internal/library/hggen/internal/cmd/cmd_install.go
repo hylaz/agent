@@ -11,7 +11,7 @@ import (
 
 	"github.com/gogf/gf/v2/frame/g"
 
-	"hotgo/internal/library/hggen/internal/service"
+	"github.com/hylaz/agent/internal/library/hggen/internal/service"
 )
 
 var (

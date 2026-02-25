@@ -6,8 +6,8 @@
 package consts
 
 import (
-	"hotgo/internal/library/dict"
-	"hotgo/internal/model"
+	"github.com/hylaz/agent/internal/library/dict"
+	"github.com/hylaz/agent/internal/model"
 )
 
 func init() {

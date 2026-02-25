@@ -7,9 +7,10 @@ package service
 
 import (
 	"context"
-	"hotgo/api/servmsg"
-	"hotgo/internal/library/cron"
-	"hotgo/internal/library/network/tcp"
+
+	"github.com/hylaz/agent/api/servmsg"
+	"github.com/hylaz/agent/internal/library/cron"
+	"github.com/hylaz/agent/internal/library/network/tcp"
 )
 
 type (

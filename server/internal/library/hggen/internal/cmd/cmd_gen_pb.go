@@ -6,7 +6,7 @@
 
 package cmd
 
-import "hotgo/internal/library/hggen/internal/cmd/genpb"
+import "github.com/hylaz/agent/internal/library/hggen/internal/cmd/genpb"
 
 type (
 	cGenPb = genpb.CGenPb

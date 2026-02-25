@@ -6,13 +6,14 @@
 package middleware
 
 import (
+	"reflect"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/internal/global"
-	"hotgo/internal/library/response"
-	"hotgo/utility/validate"
-	"reflect"
+	"github.com/hylaz/agent/internal/global"
+	"github.com/hylaz/agent/internal/library/response"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 // PreFilter 请求输入预处理

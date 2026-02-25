@@ -7,11 +7,12 @@ package sys
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
-	"hotgo/api/admin/cron"
-	"hotgo/api/servmsg"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/api/admin/cron"
+	"github.com/hylaz/agent/api/servmsg"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

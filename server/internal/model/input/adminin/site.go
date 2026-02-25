@@ -2,9 +2,10 @@ package adminin
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 // RegisterInp 账号注册

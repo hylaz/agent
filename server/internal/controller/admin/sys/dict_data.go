@@ -7,9 +7,10 @@ package sys
 
 import (
 	"context"
-	"hotgo/api/admin/dict"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/dict"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

@@ -9,10 +9,11 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"github.com/gogf/gf/v2/frame/g"
 	"hash/fnv"
-	"hotgo/internal/model"
 	"strconv"
+
+	"github.com/gogf/gf/v2/frame/g"
+	"github.com/hylaz/agent/internal/model"
 )
 
 const (

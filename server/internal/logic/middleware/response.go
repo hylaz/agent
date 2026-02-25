@@ -6,10 +6,10 @@
 package middleware
 
 import (
-	"hotgo/internal/consts"
-	"hotgo/internal/library/response"
-	"hotgo/utility/charset"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/response"
+	"github.com/hylaz/agent/utility/charset"
+	"github.com/hylaz/agent/utility/simple"
 
 	"github.com/gogf/gf/v2/errors/gcode"
 	"github.com/gogf/gf/v2/errors/gerror"

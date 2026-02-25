@@ -8,7 +8,7 @@ package storager
 import (
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/entity"
 )
 
 // FileMeta 文件元数据

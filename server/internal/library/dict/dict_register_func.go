@@ -8,8 +8,9 @@ package dict
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/model"
 	"sync"
+
+	"github.com/hylaz/agent/internal/model"
 )
 
 // FuncDict 方法字典，实现本接口即可使用内置方法字典

@@ -7,7 +7,7 @@ package hook
 
 import (
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/internal/service"
 )
 
 type sHook struct {

@@ -7,10 +7,11 @@ package admin
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
-	"hotgo/internal/dao"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/service"
 )
 
 type sAdminMemberPost struct{}

@@ -7,9 +7,10 @@ package wechat
 
 import (
 	"context"
-	"github.com/gogf/gf/v2/os/gcache"
-	"hotgo/internal/library/cache"
 	"time"
+
+	"github.com/gogf/gf/v2/os/gcache"
+	"github.com/hylaz/agent/internal/library/cache"
 )
 
 type Cache struct {

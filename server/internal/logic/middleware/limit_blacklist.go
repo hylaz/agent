@@ -8,8 +8,8 @@ package middleware
 import (
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/library/response"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/internal/library/response"
+	"github.com/hylaz/agent/internal/service"
 )
 
 // Blacklist IP黑名单限制中间件

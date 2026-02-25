@@ -7,8 +7,8 @@ package common
 
 import (
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/adminin"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/model/input/adminin"
 )
 
 // LoginLogoutReq 注销登录

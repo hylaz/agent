@@ -7,8 +7,9 @@ package service
 
 import (
 	"context"
-	"hotgo/internal/model/input/commonin"
-	"hotgo/internal/model/input/sysin"
+
+	"github.com/hylaz/agent/internal/model/input/commonin"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 
 	"github.com/gogf/gf/v2/net/ghttp"
 )

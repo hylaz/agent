@@ -9,13 +9,14 @@ package adminin
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/library/location"
-	"hotgo/internal/model/input/form"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/library/hgorm/hook"
+	"github.com/hylaz/agent/internal/library/location"
+	"github.com/hylaz/agent/internal/model/input/form"
 
 	"github.com/gogf/gf/v2/os/gtime"
 )

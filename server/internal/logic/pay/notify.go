@@ -9,18 +9,19 @@ package pay
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/encoding/gjson"
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gctx"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/location"
-	"hotgo/internal/library/payment"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/payin"
-	"hotgo/internal/service"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/location"
+	"github.com/hylaz/agent/internal/library/payment"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/payin"
+	"github.com/hylaz/agent/internal/service"
 )
 
 // RegisterNotifyCall 注册支付成功回调方法

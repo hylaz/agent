@@ -8,6 +8,8 @@ package token
 import (
 	"context"
 	"fmt"
+	"time"
+
 	"github.com/gogf/gf/v2/crypto/gmd5"
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
@@ -16,12 +18,11 @@ import (
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gconv"
 	"github.com/golang-jwt/jwt/v5"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/cache"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/model"
-	"hotgo/utility/simple"
-	"time"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/cache"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 type Claims struct {
@@ -291,7 +292,7 @@ func GetAuthorization(r *ghttp.Request) string {
 
 // GetAuthKey 认证key
 func GetAuthKey(token string) string {
-	return gmd5.MustEncryptString("hotgo" + token)
+	return gmd5.MustEncryptString("github.com/hylaz/agent" + token)
 }
 
 // GetTokenKey 令牌缓存key

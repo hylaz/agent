@@ -7,8 +7,9 @@ package api
 
 import (
 	"context"
-	"hotgo/addons/hgexample/api/api/index"
-	"hotgo/addons/hgexample/service"
+
+	"github.com/hylaz/agent/addons/hgexample/api/api/index"
+	"github.com/hylaz/agent/addons/hgexample/service"
 )
 
 var (

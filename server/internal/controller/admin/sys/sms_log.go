@@ -7,8 +7,9 @@ package sys
 
 import (
 	"context"
-	"hotgo/api/admin/smslog"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/smslog"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

@@ -7,15 +7,16 @@ package router
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/consts"
-	"hotgo/internal/controller/admin/admin"
-	"hotgo/internal/controller/admin/common"
-	"hotgo/internal/controller/admin/pay"
-	"hotgo/internal/controller/admin/sys"
-	"hotgo/internal/router/genrouter"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/controller/admin/admin"
+	"github.com/hylaz/agent/internal/controller/admin/common"
+	"github.com/hylaz/agent/internal/controller/admin/pay"
+	"github.com/hylaz/agent/internal/controller/admin/sys"
+	"github.com/hylaz/agent/internal/router/genrouter"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 func Admin(ctx context.Context, group *ghttp.RouterGroup) {

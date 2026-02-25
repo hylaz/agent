@@ -24,8 +24,8 @@ import (
 	"github.com/gogf/gf/v2/util/gconv"
 	"github.com/gogf/gf/v2/util/gtag"
 
-	"hotgo/internal/library/hggen/internal/utility/mlog"
-	"hotgo/internal/library/hggen/internal/utility/utils"
+	"github.com/hylaz/agent/internal/library/hggen/internal/utility/mlog"
+	"github.com/hylaz/agent/internal/library/hggen/internal/utility/utils"
 )
 
 const (

@@ -8,8 +8,9 @@ package sms
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/model/input/sysin"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 )
 
 // Drive 短信驱动

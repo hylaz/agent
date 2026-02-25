@@ -7,9 +7,10 @@ package admin
 
 import (
 	"context"
-	"hotgo/api/admin/notice"
-	"hotgo/internal/consts"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/notice"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

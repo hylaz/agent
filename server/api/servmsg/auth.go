@@ -6,8 +6,8 @@
 package servmsg
 
 import (
-	"hotgo/internal/library/network/tcp"
-	"hotgo/internal/model/input/servmsgin"
+	"github.com/hylaz/agent/internal/library/network/tcp"
+	"github.com/hylaz/agent/internal/model/input/servmsgin"
 )
 
 // AuthSummaryReq 授权信息

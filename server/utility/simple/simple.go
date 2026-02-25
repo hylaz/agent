@@ -7,6 +7,7 @@ package simple
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/crypto/gmd5"
 	"github.com/gogf/gf/v2/encoding/gbase64"
 	"github.com/gogf/gf/v2/errors/gerror"
@@ -14,8 +15,8 @@ import (
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gfile"
 	"github.com/gogf/gf/v2/os/glog"
-	"hotgo/internal/consts"
-	"hotgo/utility/encrypt"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/utility/encrypt"
 )
 
 // RouterPrefix 获取应用路由前缀

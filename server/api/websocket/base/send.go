@@ -7,7 +7,7 @@ package base
 
 import (
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model/input/websocketin"
+	"github.com/hylaz/agent/internal/model/input/websocketin"
 )
 
 // SendToTagReq 发送标签消息

@@ -8,12 +8,13 @@ package queue
 import (
 	"context"
 	"fmt"
+	"time"
+
 	"github.com/IBM/sarama"
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/consts"
-	"hotgo/utility/simple"
-	"time"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 type KafkaMq struct {
@@ -157,7 +158,7 @@ func RegisterKafkaMqConsumer(connOpt KafkaConfig) (client MqConsumer, err error)
 // RegisterKafkaProducer 注册并启动生产者接口实现
 func RegisterKafkaProducer(connOpt KafkaConfig) (client MqProducer, err error) {
 	mqIns := &KafkaMq{}
-	connOpt.ClientId = "HOTGO-Producer"
+	connOpt.ClientId = "github.com/hylaz/agent-Producer"
 
 	// 这里如果使用go程需要处理chan同步问题
 	if err = doRegisterKafkaProducer(connOpt, mqIns); err != nil {

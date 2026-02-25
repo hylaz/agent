@@ -7,10 +7,11 @@ package useragent
 
 import (
 	"fmt"
-	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/consts"
 	"regexp"
 	"strings"
+
+	"github.com/gogf/gf/v2/text/gstr"
+	"github.com/hylaz/agent/internal/consts"
 )
 
 // GetOs 获取OS名称

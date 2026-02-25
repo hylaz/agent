@@ -7,10 +7,11 @@ package tcpserver
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/library/network/tcp"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
+	"github.com/hylaz/agent/internal/library/network/tcp"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 type sTCPServer struct {

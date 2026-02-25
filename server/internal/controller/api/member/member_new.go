@@ -5,7 +5,7 @@
 package member
 
 import (
-	"hotgo/api/api/member"
+	"github.com/hylaz/agent/api/api/member"
 )
 
 type ControllerV1 struct{}

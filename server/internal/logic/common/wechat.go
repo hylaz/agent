@@ -8,6 +8,8 @@ package common
 import (
 	"context"
 	"fmt"
+	"time"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
@@ -15,16 +17,15 @@ import (
 	"github.com/gogf/gf/v2/os/gctx"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/util/gmeta"
-	"hotgo/api/admin/common"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/cache"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/response"
-	"hotgo/internal/library/token"
-	"hotgo/internal/library/wechat"
-	"hotgo/internal/model/input/commonin"
-	"hotgo/internal/service"
-	"time"
+	"github.com/hylaz/agent/api/admin/common"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/cache"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/library/response"
+	"github.com/hylaz/agent/internal/library/token"
+	"github.com/hylaz/agent/internal/library/wechat"
+	"github.com/hylaz/agent/internal/model/input/commonin"
+	"github.com/hylaz/agent/internal/service"
 )
 
 type sCommonWechat struct {

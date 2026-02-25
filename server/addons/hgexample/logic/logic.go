@@ -5,5 +5,5 @@
 package logic
 
 import (
-	_ "hotgo/addons/hgexample/logic/sys"
+	_ "github.com/hylaz/agent/addons/hgexample/logic/sys"
 )

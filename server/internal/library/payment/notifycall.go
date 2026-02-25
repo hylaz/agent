@@ -7,12 +7,13 @@ package payment
 
 import (
 	"context"
+	"sync"
+
 	"github.com/gogf/gf/v2/encoding/gjson"
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/model/input/payin"
-	"hotgo/utility/simple"
-	"sync"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/model/input/payin"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 // 异步回调

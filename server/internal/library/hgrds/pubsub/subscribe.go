@@ -7,12 +7,13 @@ package pubsub
 
 import (
 	"context"
+	"sync"
+
 	"github.com/gogf/gf/v2/database/gredis"
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gctx"
-	"hotgo/utility/simple"
-	"sync"
+	"github.com/hylaz/agent/utility/simple"
 )
 
 type SubHandler func(ctx context.Context, message *gredis.Message)

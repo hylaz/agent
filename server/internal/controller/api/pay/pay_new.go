@@ -5,7 +5,7 @@
 package pay
 
 import (
-	"hotgo/api/api/pay"
+	"github.com/hylaz/agent/api/api/pay"
 )
 
 type ControllerV1 struct{}

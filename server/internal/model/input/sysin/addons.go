@@ -7,10 +7,11 @@ package sysin
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/text/gregex"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/model/input/form"
+	"github.com/hylaz/agent/internal/library/addons"
+	"github.com/hylaz/agent/internal/model/input/form"
 )
 
 // AddonsListInp 获取列表

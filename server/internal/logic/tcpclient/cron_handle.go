@@ -7,8 +7,9 @@ package tcpclient
 
 import (
 	"context"
-	"hotgo/api/servmsg"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/servmsg"
+	"github.com/hylaz/agent/internal/service"
 )
 
 // OnCronDelete 删除任务

@@ -9,8 +9,9 @@ package admin
 
 import (
 	"context"
-	"hotgo/api/admin/creditslog"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/creditslog"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

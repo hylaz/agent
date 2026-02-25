@@ -8,9 +8,10 @@ package sys
 
 import (
 	"context"
-	"hotgo/addons/hgexample/api/admin/tenantorder"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/addons/hgexample/service"
+
+	"github.com/hylaz/agent/addons/hgexample/api/admin/tenantorder"
+	"github.com/hylaz/agent/addons/hgexample/model/input/sysin"
+	"github.com/hylaz/agent/addons/hgexample/service"
 )
 
 var (

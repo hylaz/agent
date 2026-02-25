@@ -7,10 +7,11 @@ package contexts
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/consts"
-	"hotgo/internal/model"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/model"
 )
 
 // Init 初始化上下文对象指针到上下文对象中，以便后续的请求流程中可以修改

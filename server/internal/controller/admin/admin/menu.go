@@ -7,8 +7,9 @@ package admin
 
 import (
 	"context"
-	"hotgo/api/admin/menu"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/menu"
+	"github.com/hylaz/agent/internal/service"
 )
 
 // Menu 菜单

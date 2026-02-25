@@ -7,24 +7,25 @@ package admin
 
 import (
 	"fmt"
+	"os"
+	"runtime"
+	"time"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/util/gconv"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/internal/websocket"
+	"github.com/hylaz/agent/utility/file"
+	"github.com/hylaz/agent/utility/format"
+	"github.com/hylaz/agent/utility/simple"
 	"github.com/shirou/gopsutil/v3/cpu"
 	"github.com/shirou/gopsutil/v3/disk"
 	"github.com/shirou/gopsutil/v3/host"
 	"github.com/shirou/gopsutil/v3/mem"
 	"github.com/shirou/gopsutil/v3/process"
-	"hotgo/internal/consts"
-	"hotgo/internal/model"
-	"hotgo/internal/service"
-	"hotgo/internal/websocket"
-	"hotgo/utility/file"
-	"hotgo/utility/format"
-	"hotgo/utility/simple"
-	"os"
-	"runtime"
-	"time"
 )
 
 var (

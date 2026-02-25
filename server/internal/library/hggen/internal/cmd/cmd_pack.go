@@ -16,8 +16,8 @@ import (
 	"github.com/gogf/gf/v2/os/gres"
 	"github.com/gogf/gf/v2/util/gtag"
 
-	"hotgo/internal/library/hggen/internal/utility/allyes"
-	"hotgo/internal/library/hggen/internal/utility/mlog"
+	"github.com/hylaz/agent/internal/library/hggen/internal/utility/allyes"
+	"github.com/hylaz/agent/internal/library/hggen/internal/utility/mlog"
 )
 
 var (

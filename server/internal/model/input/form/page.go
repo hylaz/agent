@@ -6,7 +6,7 @@
 package form
 
 import (
-	"hotgo/internal/consts"
+	"github.com/hylaz/agent/internal/consts"
 )
 
 type ReqPageFunc interface {

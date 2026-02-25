@@ -7,11 +7,12 @@ package router
 
 import (
 	"context"
-	"hotgo/internal/consts"
-	"hotgo/internal/controller/api/member"
-	"hotgo/internal/controller/api/pay"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/controller/api/member"
+	"github.com/hylaz/agent/internal/controller/api/pay"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/simple"
 
 	"github.com/gogf/gf/v2/net/ghttp"
 )

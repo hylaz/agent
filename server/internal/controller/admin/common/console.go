@@ -7,7 +7,8 @@ package common
 
 import (
 	"context"
-	"hotgo/api/admin/common"
+
+	"github.com/hylaz/agent/api/admin/common"
 )
 
 var Console = cConsole{}

@@ -7,9 +7,9 @@
 package normaltreedemo
 
 import (
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/utility/tree"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/utility/tree"
 
 	"github.com/gogf/gf/v2/frame/g"
 )

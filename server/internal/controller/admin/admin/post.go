@@ -7,8 +7,9 @@ package admin
 
 import (
 	"context"
-	"hotgo/api/admin/post"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/post"
+	"github.com/hylaz/agent/internal/service"
 )
 
 // Post 岗位

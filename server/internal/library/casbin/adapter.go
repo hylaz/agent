@@ -9,10 +9,11 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
 	"math"
 	"strings"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
 
 	"github.com/casbin/casbin/v2/model"
 	"github.com/casbin/casbin/v2/persist"

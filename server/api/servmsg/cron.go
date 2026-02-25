@@ -6,8 +6,8 @@
 package servmsg
 
 import (
-	"hotgo/internal/library/network/tcp"
-	"hotgo/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/library/network/tcp"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 )
 
 // CronDeleteReq 删除任务

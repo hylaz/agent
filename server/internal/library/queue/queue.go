@@ -6,13 +6,14 @@
 package queue
 
 import (
+	"sync"
+	"time"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gctx"
-	"hotgo/internal/library/queue/disk"
-	"hotgo/utility/charset"
-	"sync"
-	"time"
+	"github.com/hylaz/agent/internal/library/queue/disk"
+	"github.com/hylaz/agent/utility/charset"
 )
 
 type MqProducer interface {
@@ -179,7 +180,7 @@ func NewConsumer(groupName string) (mqClient MqConsumer, err error) {
 			return item, nil
 		}
 
-		clientId := "hotgo-consumer-" + groupName
+		clientId := "github.com/hylaz/agent-consumer-" + groupName
 		if config.Kafka.RandClient {
 			clientId += "-" + randTag
 		}

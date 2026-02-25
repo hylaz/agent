@@ -7,8 +7,9 @@ package storager
 
 import (
 	"context"
-	"hotgo/internal/dao"
-	"hotgo/internal/model"
+
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/model"
 
 	"github.com/gogf/gf/v2/database/gdb"
 )

@@ -7,8 +7,8 @@
 package tenantorder
 
 import (
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/internal/model/input/form"
+	"github.com/hylaz/agent/addons/hgexample/model/input/sysin"
+	"github.com/hylaz/agent/internal/model/input/form"
 
 	"github.com/gogf/gf/v2/frame/g"
 )

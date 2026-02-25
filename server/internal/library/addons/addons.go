@@ -7,8 +7,9 @@ package addons
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/consts"
+	"github.com/hylaz/agent/internal/consts"
 )
 
 var cacheResourcePath string

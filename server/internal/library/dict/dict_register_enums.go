@@ -7,8 +7,9 @@ package dict
 
 import (
 	"fmt"
-	"hotgo/internal/model"
 	"sync"
+
+	"github.com/hylaz/agent/internal/model"
 )
 
 type EnumsOption struct {

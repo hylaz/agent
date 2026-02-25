@@ -7,14 +7,15 @@ package router
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/addons/hgexample/controller/websocket"
-	"hotgo/addons/hgexample/controller/websocket/handler"
-	"hotgo/addons/hgexample/global"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/service"
-	ws "hotgo/internal/websocket"
+	"github.com/hylaz/agent/addons/hgexample/controller/websocket"
+	"github.com/hylaz/agent/addons/hgexample/controller/websocket/handler"
+	"github.com/hylaz/agent/addons/hgexample/global"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/addons"
+	"github.com/hylaz/agent/internal/service"
+	ws "github.com/hylaz/agent/internal/websocket"
 )
 
 // WebSocket ws路由配置

@@ -9,8 +9,9 @@ package pay
 
 import (
 	"context"
-	"hotgo/api/admin/pay"
-	"hotgo/internal/service"
+
+	"github.com/hylaz/agent/api/admin/pay"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

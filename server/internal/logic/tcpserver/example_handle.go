@@ -8,13 +8,14 @@ package tcpserver
 import (
 	"context"
 	"fmt"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/api/servmsg"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/network/tcp"
-	"hotgo/internal/model/input/servmsgin"
+	"github.com/hylaz/agent/api/servmsg"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/network/tcp"
+	"github.com/hylaz/agent/internal/model/input/servmsgin"
 )
 
 // OnExampleHello 一个tcp请求例子

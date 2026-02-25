@@ -7,11 +7,12 @@ package hgorm
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model"
-	"hotgo/utility/tree"
-	"hotgo/utility/validate"
+	"github.com/hylaz/agent/internal/model"
+	"github.com/hylaz/agent/utility/tree"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 // GenSubTree 生成下级关系树

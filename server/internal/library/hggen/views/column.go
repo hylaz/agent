@@ -10,9 +10,9 @@ import (
 	"fmt"
 	"strings"
 
-	"hotgo/internal/consts"
-	"hotgo/internal/library/hggen/internal/cmd/gendao"
-	"hotgo/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/library/hggen/internal/cmd/gendao"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/frame/g"

@@ -11,8 +11,8 @@ import (
 	"github.com/gogf/gf/v2/os/gctx"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/model"
+	"github.com/hylaz/agent/internal/library/contexts"
+	"github.com/hylaz/agent/internal/model"
 )
 
 // JsonExit 返回JSON数据并退出当前HTTP执行函数

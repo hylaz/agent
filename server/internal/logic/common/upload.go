@@ -7,12 +7,13 @@ package common
 
 import (
 	"context"
-	"hotgo/internal/library/storager"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/file"
-	"hotgo/utility/format"
 	"time"
+
+	"github.com/hylaz/agent/internal/library/storager"
+	"github.com/hylaz/agent/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/utility/file"
+	"github.com/hylaz/agent/utility/format"
 
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"

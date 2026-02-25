@@ -7,14 +7,15 @@ package addons
 
 import (
 	"context"
+	"sort"
+	"sync"
+	"time"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gfile"
 	"github.com/gogf/gf/v2/os/gres"
-	"hotgo/internal/model/input/form"
-	"sort"
-	"sync"
-	"time"
+	"github.com/hylaz/agent/internal/model/input/form"
 )
 
 // Option 模块启动选项

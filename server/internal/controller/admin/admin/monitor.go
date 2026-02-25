@@ -7,19 +7,20 @@ package admin
 
 import (
 	"context"
+	"sort"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/api/admin/monitor"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/service"
-	"hotgo/internal/websocket"
-	"hotgo/utility/simple"
-	"hotgo/utility/useragent"
-	"sort"
+	"github.com/hylaz/agent/api/admin/monitor"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/model/entity"
+	"github.com/hylaz/agent/internal/model/input/form"
+	"github.com/hylaz/agent/internal/service"
+	"github.com/hylaz/agent/internal/websocket"
+	"github.com/hylaz/agent/utility/simple"
+	"github.com/hylaz/agent/utility/useragent"
 )
 
 // Monitor 监控

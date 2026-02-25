@@ -8,13 +8,14 @@ package payment
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/payment/alipay"
-	"hotgo/internal/library/payment/qqpay"
-	"hotgo/internal/library/payment/wxpay"
-	"hotgo/internal/model/input/payin"
-	"hotgo/utility/validate"
+
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/dao"
+	"github.com/hylaz/agent/internal/library/payment/alipay"
+	"github.com/hylaz/agent/internal/library/payment/qqpay"
+	"github.com/hylaz/agent/internal/library/payment/wxpay"
+	"github.com/hylaz/agent/internal/model/input/payin"
+	"github.com/hylaz/agent/utility/validate"
 
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/util/grand"

@@ -7,11 +7,12 @@ package cmd
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/os/gcmd"
-	_ "hotgo/internal/crons"
-	"hotgo/internal/global"
-	"hotgo/internal/library/cron"
-	"hotgo/internal/service"
+	_ "github.com/hylaz/agent/internal/crons"
+	"github.com/hylaz/agent/internal/global"
+	"github.com/hylaz/agent/internal/library/cron"
+	"github.com/hylaz/agent/internal/service"
 )
 
 var (

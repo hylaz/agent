@@ -6,7 +6,7 @@
 package websocketin
 
 import (
-	"hotgo/internal/websocket"
+	"github.com/hylaz/agent/internal/websocket"
 )
 
 // SendToTagInp 发送标签消息

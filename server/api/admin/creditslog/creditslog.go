@@ -9,8 +9,8 @@ package creditslog
 
 import (
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/model/input/form"
+	"github.com/hylaz/agent/internal/model/input/adminin"
+	"github.com/hylaz/agent/internal/model/input/form"
 )
 
 // ListReq 查询资产变动列表

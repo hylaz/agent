@@ -7,8 +7,8 @@ package views
 
 import (
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/consts"
-	"hotgo/internal/model/input/sysin"
+	"github.com/hylaz/agent/internal/consts"
+	"github.com/hylaz/agent/internal/model/input/sysin"
 )
 
 // 默认表单组件映射 Ts -> 表单组件

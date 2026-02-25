@@ -7,11 +7,12 @@ package tcpserver
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gcode"
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/library/network/tcp"
-	"hotgo/utility/validate"
+	"github.com/hylaz/agent/internal/library/network/tcp"
+	"github.com/hylaz/agent/utility/validate"
 )
 
 // 免登录路由
